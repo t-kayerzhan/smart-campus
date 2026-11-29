@@ -1,4 +1,3 @@
-
 export function hhmmToMinutes(hhmm: string): number {
   if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(hhmm)) {
     return NaN;
@@ -7,7 +6,6 @@ export function hhmmToMinutes(hhmm: string): number {
   const [hours, minutes] = hhmm.split(':').map(Number);
   return hours * 60 + minutes;
 }
-
 
 export function minutesToHHMM(min: number): string {
   const h = Math.floor(min / 60);
